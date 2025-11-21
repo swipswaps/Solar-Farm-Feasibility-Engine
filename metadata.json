@@ -1,0 +1,5 @@
+{
+  "name": "SolarScout AI",
+  "description": "An intelligent solar farm visualization tool that simulates Google Earth-style analysis using Gemini AI to calculate irradiance, assess terrain, and visualize solar panel installations.",
+  "requestFramePermissions": []
+}
